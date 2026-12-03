@@ -30,7 +30,7 @@ tips:
   - Keep the fridge about 60–70% full so cold air circulates and food spoils less.
   - Checking dates once a week, the day before grocery shopping, means fewer big cleanups.
 picks: [starter-kit]
-related: [microwave, cutting-board, sink-drain]
+related: [kimchi-fridge, microwave, cutting-board]
 publishedAt: 2026-09-30
 updatedAt: 2026-11-30
 ---

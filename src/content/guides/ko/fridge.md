@@ -47,7 +47,7 @@ kit:
     - role: "냄새 흡수"
       id: baking-soda
 picks: [starter-kit]
-related: [microwave, cutting-board, sink-drain]
+related: [kimchi-fridge, microwave, cutting-board]
 publishedAt: 2026-09-30
 updatedAt: 2026-11-30
 ---
