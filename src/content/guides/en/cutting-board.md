@@ -31,6 +31,7 @@ tips:
   - Wetting the board with cold water before use helps stop colors and smells from soaking in.
 picks: [basic-cleaners]
 related: [sink-drain, burnt-pot, microwave]
+updatedAt: 2026-12-07
 publishedAt: 2026-09-30
 ---
 
@@ -50,3 +51,9 @@ A cutting board gets new tiny grooves every day from your knife. Moisture and fo
 
 **Can I use chlorine bleach?**
 For plastic boards, a short soak at the dilution on the label is fine. Oxygen bleach is easier at home because it smells less and rinses off easily. If you do use chlorine bleach, rinse thoroughly so it never meets vinegar or citric acid.
+
+**My wooden board feels greasy.**
+After meat or fried food, wash it quickly with warm water and dish soap along the grain, then scrub with coarse salt to lift the grease. Do not soak it, and stand it up to dry. If it is sticky from too much board oil, wipe off the excess with a dry cloth and use only a thin coat next time.
+
+**My silicone or TPU board is stained red from kimchi.**
+Chili pigment dissolves in oil, so **wash with dish soap first**. Leave the soap on for about five minutes, wipe with a soft sponge, and set the board in the sun for a day or two to fade what is left. Silicone often keeps a faint tint, so keeping one board just for kimchi and chili paste is easiest.
