@@ -31,6 +31,7 @@ tips:
 picks: [basic-cleaners]
 related: [faucet, bathroom-mirror, tile-grout]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-08
 ---
 
 ## Why limescale builds up
@@ -41,7 +42,35 @@ Tap water contains dissolved minerals like calcium and magnesium. Each time the 
 
 If the spray is still weak after descaling, check the small mesh screen where the head connects to the hose. Unscrew the connection and you will find a round screen that often catches sand or rust flakes. Brush it clean and screw it back. If pressure is still low, the issue may be your home's water pressure or water heater.
 
+## By type of shower head
+
+| Shower head | Tip |
+|---|---|
+| Standard detachable head | Easiest to soak whole in a bowl of citric acid solution |
+| Filter shower head | Remove the filter and soak only the head. Replace the filter on schedule rather than washing it |
+| Silicone nozzle head | After soaking, press each nozzle with your finger to push the scale out |
+| Gold or black plated head | Soak for 30 minutes or less, then rinse and dry right away |
+| Large ceiling rain head | If a bag will not fit, cover the face with paper towels soaked in the solution and wrap with plastic wrap |
+
+## When to replace the shower head
+
+If the spray is still uneven after descaling, the inside is blocked or worn. Replacing it is quicker than cleaning if any of these apply:
+
+- The spray still pulls to one side after two or three descaling rounds
+- The silicone nozzles are cracked or have gone hard
+- The plating is peeling and you can see rust
+- Black specks come out every time you turn on the water
+
 ## FAQ
 
 **Can I use vinegar?**
 Yes. Mix vinegar and water 1:1 and soak the same way. Citric acid is odorless and more consistent, so we recommend it.
+
+**The filter in my shower head has turned yellow.**
+That is rust or sand from the pipes being caught. It means the filter is working. Replace it rather than washing and reusing it.
+
+**My shower head is fixed to the wall and cannot be soaked.**
+The bag-and-rubber-band method still works. If the bag does not fit, wrap the face in paper towels soaked in citric acid solution, cover with plastic wrap and leave for an hour.
+
+**The shower hose has white water marks.**
+Dip a sponge in the citric acid solution you used for the head, wipe the hose and rinse. Metal coil hoses trap scale in the grooves, so scrub them with a toothbrush.

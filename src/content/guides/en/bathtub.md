@@ -30,6 +30,7 @@ tips:
 picks: [basic-cleaners]
 related: [shower-glass, silicone-mold, washbasin-drain]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-08
 ---
 
 ## Two kinds of grime, two cleaners
@@ -46,7 +47,31 @@ Bathtubs collect two types of grime. The **gray or yellow ring** is an oily mix 
 
 Most home bathtubs are acrylic, and a soft sponge with mild detergent is the safest choice.
 
+## How often depends on how you use it
+
+| Your bathtub | Cleaning schedule |
+|---|---|
+| Daily baths | Rinse with the shower right after + detergent clean once a week |
+| Soaks once or twice a week | Rinse on the day you use it + detergent clean once a week |
+| Showering while standing in the tub | Water marks build up on the floor. Wipe with citric acid solution weekly and dry |
+| Rarely used | Run water through once a month to keep drain smells away |
+
+When a tub sits unused, the water held in the drain trap can dry out and let sewer smells up. Running the tap now and then is enough to prevent it.
+
+## If water drains slowly
+
+If the water is still slow after clearing hair from the strainer, hair and soap scum have clumped further down. Most tub stoppers come out with a twist or a pull. Take it out, check inside, and clear anything out of reach the same way as [unclogging a bathroom sink drain](/en/guides/washbasin-drain/).
+
 ## FAQ
 
 **My bathtub has turned yellow all over.**
 If an old acrylic tub is yellow all over, the material itself may be discolored rather than dirty. Cleaning will not reverse it; refinishing or replacement is the option.
+
+**Can I use a melamine sponge?**
+We do not recommend it. A melamine sponge works like very fine sandpaper. It dulls acrylic and leaves micro-scratches that grime clings to.
+
+**It has turned black under the non-slip mat.**
+Water collected under the mat and mold grew. Take the mat out and wash it, clean the tub floor with detergent and let it dry fully. Standing suction mats up to dry after each use stops it coming back.
+
+**There are black spots on the caulk between the tub and the wall.**
+That is mold, and detergent will not shift it. Follow [removing black mold from bathroom silicone](/en/guides/silicone-mold/).

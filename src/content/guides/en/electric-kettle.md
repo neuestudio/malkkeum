@@ -32,6 +32,7 @@ tips:
 picks: [basic-cleaners]
 related: [shower-head, faucet, burnt-pot]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-08
 ---
 
 ## What the white flakes are
@@ -42,7 +43,30 @@ The white film or flakes floating in your kettle are limescale: calcium and magn
 
 Vinegar works on the same principle. Mix water and vinegar 3:1 and use the same method. The smell tends to linger in the kettle, though, so you will need to rinse more times. Odorless citric acid is much easier.
 
+## It depends a little on the kettle
+
+| Kettle | What to do |
+|---|---|
+| Stainless steel interior | Follow the basic method above |
+| Glass kettle | Same method. Sudden temperature changes, like pouring cold water in right after boiling, stress the glass, so let it cool before rinsing |
+| Coated interior | Use a sponge only, no abrasives or brushes. If the manual describes a cleaning method, follow it |
+| Temperature-control or keep-warm kettle | Set it to "boil," not "keep warm," so the citric acid works properly |
+| Baby formula kettle | Same principle. Use the manufacturer's cleaning mode if there is one, and rinse with plain boiled water at least twice |
+
+## How often to descale
+
+How fast scale builds up depends on your local water and how much you use the kettle. If you boil tap water every day, once a month is typical; if you mostly use filtered water, every two or three months is often enough. The surest sign is **a white film starting to show on the bottom**. A thin layer dissolves quickly, without the full hour of waiting.
+
 ## FAQ
 
 **There is a rainbow sheen inside my kettle.**
 That is stainless steel reacting with heat and minerals. It usually fades along with the scale when you use citric acid, and it is not rust.
+
+**Can I drink the water I boiled with citric acid?**
+Citric acid is used in food, but the water now holds dissolved scale, so pour it out. Boil plain water once or twice afterwards and no taste remains.
+
+**There is still a white film after an hour.**
+Scale that has built up for a long time will not all dissolve at once. Repeat with 2 tablespoons of citric acid. Any thin film left can wait for next month's clean. Do not scrape it.
+
+**Is it safe to drink water with limescale in it?**
+It is not harmful, but it tastes flat and flakes float in your cup. Once you can see them, it is time to descale.
