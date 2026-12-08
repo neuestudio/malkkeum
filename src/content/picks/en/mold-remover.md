@@ -13,6 +13,7 @@ products:
     point: Chlorine removers irritate skin. Elbow-length gloves protect you from splashes too.
 related: [silicone-mold, tile-grout, toilet-stain]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-08
 ---
 
 Bathroom mold does not scrub off easily, because it **roots into caulk and grout**. So when choosing a mold remover, **how long it stays in contact** matters more than how strong it is.
@@ -39,5 +40,40 @@ Most bathroom mold removers contain **sodium hypochlorite (chlorine)**, the same
 - **Move colored items.** Splashes bleach bath mats and towels.
 
 Step-by-step instructions are in [removing black mold from bathroom silicone](/en/guides/silicone-mold/) and [cleaning bathroom tile grout](/en/guides/tile-grout/).
+
+## 4. Choose by location
+
+| Location | Best product | Tip |
+|---|---|---|
+| Sink and bathtub caulk | Gel | Apply thickly over the mold and leave it for the labeled time |
+| Tile grout | Gel or foaming spray + grout brush | Let it soak, scrub with the brush and rinse well |
+| Tile walls, shower enclosures | Foaming spray | Spray top to bottom and wipe up runs right away |
+| Ceiling corners | Spray onto a cloth first | Spraying overhead can get into your eyes |
+| Wallpaper, wood | Avoid bathroom mold removers | They bleach or stain. See [preventing condensation mold](/en/magazine/condensation-mold/) |
+
+## Why it does not come off
+
+- **Not enough contact time**: spray may have run off after a few minutes. This is why gel works better on caulk lines.
+- **Applied over water**: it gets diluted and weakens. After a shower, dry the area with a towel first.
+- **The caulk is stained through**: if black spots remain after two or three rounds, the pigment is inside the caulk. Re-caulking is faster at that point.
+- **It keeps coming back**: that is a moisture problem, not a cleaning one. Squeegee after showers and run the fan long enough. Check [cleaning the bathroom fan](/en/guides/bathroom-fan/) too.
+
+## FAQ
+
+### Can I use diluted bleach instead?
+
+It is the same chlorine chemistry, but it runs like water and does not stay on caulk for long. If you use it, soak a paper towel and lay it over the mold.
+
+### Will baking soda or vinegar work?
+
+They lift some fresh surface stains, but barely touch black mold rooted in caulk and grout. If you cannot use chlorine, a paste of oxygen bleach and warm water is the next best option.
+
+### What about homes with children or pets?
+
+Keep the bathroom door closed while it works, rinse thoroughly afterwards and ventilate until the smell is gone. Store the bottle out of reach.
+
+### How long should I leave it before rinsing?
+
+It depends on the product, so follow the label. Leaving it longer does not clean better and can damage caulk or grout.
 
 ## Our picks

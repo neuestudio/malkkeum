@@ -13,17 +13,21 @@ const tools = [
     name: '쓰레기 배출일 알림',
     desc: '일반쓰레기·음식물·재활용 버리는 요일을 고르면 휴대폰 캘린더에 매주 알림으로 넣어 드려요.',
     tag: '캘린더 알림',
+    when: '이사 와서 배출 요일이 아직 헷갈릴 때, 재활용 버리는 날을 자주 놓칠 때',
+    steps: ['종류별로 버리는 요일과 알림 시간을 골라요', '"캘린더에 추가"를 눌러 아이폰·갤럭시 캘린더에 넣거나 구글 캘린더에 저장해요', '고른 시각에 맞춰 하루 전, 1시간 전, 30분 전 중 원하는 때에 매주 알림이 와요'],
   },
   {
     href: path(lang, 'tools/supplies'),
     name: '생필품 재고 체크',
     desc: '주방세제, 수세미, 휴지처럼 자주 떨어지는 생필품의 산 날을 기록하면 다음 구매일을 계산해 알림으로 알려드려요.',
     tag: '재구매 알림',
+    when: '수세미·고무장갑 바꿀 때를 놓칠 때, 세탁조 클리너나 제습제를 언제 샀는지 기억나지 않을 때',
+    steps: ['쓰는 품목을 고르고 산 날을 입력하거나 "오늘 샀어요"를 눌러요', '기본 교체 주기를 우리 집 쓰는 양에 맞게 고쳐요', '다음 구매일 알림을 캘린더에 넣어 두면 주기마다 반복돼요'],
   },
 ];
 ---
 
-<Base lang={lang} title={s.nav.tools} description="쓰레기 배출일 알림처럼 매주 반복되는 살림을 덜어 주는 말끔레시피의 생활 도구 모음이에요.">
+<Base lang={lang} title={s.nav.tools} description="쓰레기 배출일 알림, 생필품 재고 체크처럼 매주 반복되는 살림을 휴대폰 캘린더 알림으로 덜어 주는 말끔레시피의 무료 생활 도구예요.">
   <section class="wrap page-top split">
     <h1 class="label">{s.nav.tools}</h1>
     <p class="lead">매주 돌아오는 살림은 기억 대신 알림에 맡기세요. <span class="dim">말끔레시피가 만든 생활 도구예요.</span></p>
@@ -38,6 +42,8 @@ const tools = [
               <span class="tool__tag">{tool.tag}</span>
               <span class="tool__name">{tool.name}</span>
               <span class="tool__desc">{tool.desc}</span>
+              <span class="tool__when"><strong>이럴 때 써요</strong> {tool.when}</span>
+              <ol class="tool__steps">{tool.steps.map((st) => <li>{st}</li>)}</ol>
               <span class="more-link">열기 →</span>
             </a>
           </li>
@@ -45,6 +51,43 @@ const tools = [
       }
     </ul>
   </section>
+
+  <article class="wrap section split" data-pagefind-body>
+    <div></div>
+    <div class="prose">
+      <h2>왜 알림 도구를 만들었나요</h2>
+      <p>집안일을 정리하다 보면 방법을 몰라서보다 <strong>때를 놓쳐서</strong> 일이 커지는 경우가 많았어요. 재활용 버리는 날을 한 번 놓치면 베란다에 박스가 2주 동안 쌓이고, 수세미를 바꿀 때를 잊으면 세균과 냄새가 남은 채로 설거지를 하게 돼요. 세탁조 클리너도 마찬가지예요. 한 달에 한 번이면 충분한데, 마지막으로 언제 했는지 기억나지 않아 몇 달씩 미루게 되죠.</p>
+      <p>그래서 말끔레시피의 도구는 새 앱을 깔게 하지 않고, 이미 쓰고 있는 <strong>휴대폰 기본 캘린더</strong>에 반복 일정을 넣는 데 집중했어요. 한 번 넣어 두면 사이트에 다시 들어오지 않아도 알림이 계속 와요.</p>
+
+      <h2>두 도구의 차이</h2>
+      <table>
+        <thead><tr><th>구분</th><th>쓰레기 배출일 알림</th><th>생필품 재고 체크</th></tr></thead>
+        <tbody>
+          <tr><td>알려 주는 것</td><td>매주 버리는 요일</td><td>다음 구매·교체일</td></tr>
+          <tr><td>반복 주기</td><td>매주 같은 요일</td><td>품목마다 다른 일수(예: 수세미 2~4주)</td></tr>
+          <tr><td>입력할 것</td><td>종류별 배출 요일, 미리 알릴 시간</td><td>품목, 산 날, 교체 주기</td></tr>
+          <tr><td>캘린더</td><td>아이폰·갤럭시 파일, 구글 캘린더 버튼</td><td>아이폰·갤럭시 캘린더 파일</td></tr>
+        </tbody>
+      </table>
+
+      <h2>내 정보는 어디에 저장되나요</h2>
+      <p>고른 요일과 구매 기록은 <strong>지금 쓰는 기기의 브라우저에만</strong> 저장돼요. 회원가입이 없고, 말끔레시피 서버에는 남지 않아요. 그래서 다른 휴대폰이나 브라우저에서는 기록이 보이지 않고, 브라우저 기록을 지우면 함께 사라져요. 캘린더에 이미 넣은 알림은 브라우저 기록과 상관없이 그대로 남아요.</p>
+
+      <h2>알림과 함께 쓰면 좋은 글</h2>
+      <ul>
+        <li><a href={path(lang, 'magazine/cleaning-routine')}>매일·매주·매달 청소 루틴</a> — 쓰레기 버리는 날에 맞춰 주간 청소를 묶어 두면 빠뜨리는 곳이 줄어요.</li>
+        <li><a href={path(lang, 'magazine/cleaning-tools-care')}>청소 도구 관리와 교체 주기</a> — 재고 체크의 기본 주기가 어디서 왔는지, 도구별 세척법과 함께 정리했어요.</li>
+        <li><a href={path(lang, 'guides/drum-washer')}>드럼세탁기 통세척</a> — 세탁조 클리너 알림이 오면 이 순서대로 하면 돼요.</li>
+        <li><a href={path(lang, 'magazine/moisture-absorber-safety')}>제습제 물 버리는 법</a> — 제습제 교체 알림이 왔을 때 고인 물을 안전하게 버리는 법이에요.</li>
+      </ul>
+
+      <h2>자주 묻는 질문</h2>
+      <p><strong>돈을 내야 하나요?</strong><br>아니요. 두 도구 모두 무료이고 회원가입 없이 바로 쓸 수 있어요.</p>
+      <p><strong>요일이나 주기가 바뀌면 어떻게 하나요?</strong><br>캘린더에 넣은 일정은 넣은 시점의 설정으로 반복돼요. 도구에서 다시 고른 뒤 새로 추가하고, 예전 "말끔레시피" 일정은 캘린더에서 지워 주세요.</p>
+      <p><strong>우리 동네 배출 요일은 어디서 알 수 있나요?</strong><br>시·구청 홈페이지의 생활폐기물 배출 안내나 아파트 관리사무소 공지에서 확인할 수 있어요. 같은 구 안에서도 동마다 다를 수 있어요.</p>
+      <p><strong>영어로도 쓸 수 있나요?</strong><br>지금은 한국의 분리배출 기준에 맞춘 한국어 도구만 있어요.</p>
+    </div>
+  </article>
 </Base>
 
 <style>
@@ -78,6 +121,20 @@ const tools = [
   .tool__desc {
     color: var(--muted);
     max-width: 40em;
+  }
+  .tool__when {
+    font-size: 15px;
+  }
+  .tool__when strong {
+    margin-right: 6px;
+  }
+  .tool__steps {
+    margin: 4px 0 0;
+    padding-left: 1.3em;
+    color: var(--muted);
+    font-size: 15px;
+    display: grid;
+    gap: 2px;
   }
   .tool .more-link {
     margin-top: 8px;

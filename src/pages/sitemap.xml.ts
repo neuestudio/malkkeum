@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import { PUBLIC_LANGS, path, type Lang } from '../lib/i18n';
 import { langOf, slugOf, TOOL_LANGS } from '../lib/content';
 import { waste, wastePublic } from '../lib/waste';
+import site from '../../site.config.mjs';
 
 // 번역본이 있는 페이지끼리 xhtml:link 로 묶는다 (hreflang)
 export const GET: APIRoute = async ({ site }) => {
@@ -10,7 +11,8 @@ export const GET: APIRoute = async ({ site }) => {
   type Row = { alts: Partial<Record<Lang, string>>; lastmod?: Date };
   const rows: Row[] = [];
 
-  for (const p of ['', 'guides', 'magazine', 'picks', 'store', 'about', 'contact', 'privacy', 'terms']) {
+  // 스토어는 메뉴에서 숨긴 동안 사이트맵에서도 빼고 noindex (애드센스 재심사)
+  for (const p of ['', 'guides', 'magazine', 'picks', ...(site.STORE_IN_NAV ? ['store'] : []), 'about', 'contact', 'privacy', 'terms']) {
     rows.push({ alts: Object.fromEntries(PUBLIC_LANGS.map((l) => [l, path(l, p)])) });
   }
   for (const p of ['tools', 'tools/trash-day', 'tools/supplies']) {

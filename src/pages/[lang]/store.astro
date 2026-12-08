@@ -8,6 +8,7 @@ import { entries, langPaths, pickBySlugs, slugOf } from '../../lib/content';
 import { path, t, type Lang } from '../../lib/i18n';
 import { imageOf } from '../../lib/images';
 import { productUrl } from '../../lib/links';
+import site from '../../../site.config.mjs';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
@@ -30,7 +31,7 @@ const cats = (Object.keys(s.productCategory) as (keyof typeof s.productCategory)
 const tones = { cleaner: 'sand', laundry: 'sage', bathroom: 'stone', tool: 'clay', appliance: 'stone', home: 'sand', pet: 'clay' } as const;
 ---
 
-<Base lang={lang} title={s.nav.store} description={s.storeIntro.join(' ')}>
+<Base lang={lang} title={s.nav.store} description={s.storeIntro.join(' ')} noindex={!site.STORE_IN_NAV}>
   <section class="wrap page-top split">
     <h1 class="label">{s.nav.store}</h1>
     <p class="lead">{s.storeIntro[0]} <span class="dim">{s.storeIntro[1]}</span></p>

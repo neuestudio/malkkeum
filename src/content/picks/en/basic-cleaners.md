@@ -11,6 +11,7 @@ products:
     point: Washer drums, boiling cloths and yellowed whites. A powerful oxygen bleach you dissolve in warm water.
 related: [burnt-pot, electric-kettle, top-loader]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-08
 ---
 
 Walk down the cleaning aisle and you will find cleaners for bathrooms, kitchens, glass and mold. But most household cleaning can be handled with **three powders**. Each has a different chemistry, so together they cover almost every type of grime.
@@ -39,5 +40,42 @@ Open bags absorb moisture and cake. Decant into airtight containers. All three a
 ## Buy one more thing separately
 
 There is one job these three cannot do: **black mold rooted in caulk and grout**. That needs a chlorine mold remover. See [how to choose a mold remover](/en/picks/mold-remover/).
+
+## Where not to use them
+
+| Cleaner | Avoid | Why |
+|---|---|---|
+| Baking soda | Aluminum pots and containers | It can darken the metal |
+| Citric acid | Marble or engineered stone countertops, iron | Acid can etch the surface or encourage rust |
+| Oxygen bleach | Wool, silk, clothes with metal trim, aluminum | It damages the fibers or discolors metal |
+
+And **never use citric acid together with chlorine cleaners (bleach, mold removers).** They release toxic gas. See [cleaners you should never mix](/en/magazine/never-mix-cleaners/) for the full list.
+
+## Your first month with them
+
+Many people buy all three and never open them. Start where the result is easy to see.
+
+1. **Week 1, citric acid**: [descale an electric kettle](/en/guides/electric-kettle/). You can watch the white scale dissolve.
+2. **Week 2, baking soda**: [clean a burnt pot](/en/guides/burnt-pot/). Boiling and soaking loosens the burnt layer.
+3. **Week 3, oxygen bleach**: soak dishcloths and towels in warm water. Yellowing and sour smells lift out.
+4. **Week 4, oxygen bleach**: [clean a top-load washer](/en/guides/top-loader/). The floating residue shows why regular cleaning matters.
+
+## FAQ
+
+### Are they stronger mixed together?
+
+No. Baking soda (alkaline) and citric acid (acid) fizz when mixed, which looks effective, but they neutralize each other. Use one at a time and rinse before the next.
+
+### Can vinegar replace citric acid?
+
+It dissolves scale the same way, but vinegar is weaker, so you need more, and it leaves a smell. Citric acid is easier if the smell bothers you.
+
+### My powder has caked. Should I throw it out?
+
+Baking soda and citric acid are fine to break up and use. Oxygen bleach loses its oxygen when it absorbs moisture, so it can weaken. If it is heavily caked or barely fizzes in warm water, replace it.
+
+### How should I store them with children at home?
+
+Keep them up high, out of reach, and cut the label from the original bag to stick on each jar so the ingredients and warnings stay with it.
 
 ## Our picks
