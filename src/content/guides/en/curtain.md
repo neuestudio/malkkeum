@@ -32,6 +32,7 @@ tips:
 picks: [starter-kit]
 related: [window-rail, window-screen, mattress]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-08
 ---
 
 ## Curtains catch more dust than you think
@@ -47,7 +48,26 @@ Curtains are the first filter for dust and fine particles coming through the win
 | Blackout (coated) | Hand wash or dry clean | Coating can crack |
 | Velvet / silk | Dry clean | Deforms when washed |
 
+## Check the hem in winter
+
+In winter, condensation on the window runs down the frame and soaks the bottom of the curtain. When a curtain touching the glass gets wet and dries over and over, **black mold spots** easily form on the hem. Wipe the window dry each morning and hang the curtain slightly away from the glass. For heavy condensation, see [preventing condensation mold](/en/magazine/condensation-mold/) as well.
+
+If mold has already formed, soak just that area in warm water with oxygen bleach before washing. It lifts well from white or pale polyester; on dark colors, test a hidden spot first.
+
+## Blinds and roller shades are different
+
+Most fabric roller shades cannot be washed in water; getting wet can pucker the coating or spoil how they roll. Vacuum them with a brush attachment and dab stains with a damp cloth. For aluminum or wood blinds, see [cleaning blinds](/en/guides/blinds/).
+
 ## FAQ
 
 **I have no washing machine. Can I wash them in the bathtub?**
 Yes. Soak them in lukewarm water with mild detergent for 30 minutes, press gently with your feet, rinse two or three times, press out the water and hang them on the rail. Wringing them sets deep creases.
+
+**My curtains shrank in the wash.**
+Hot water or the dryer is usually the cause. Hanging them on the rail while damp and pulling down gently can recover a little, but heavy shrinkage is hard to reverse. Next time, use cold water, a wool cycle and air drying.
+
+**Rusty hooks left stains.**
+Washing with metal hooks attached can spread rust. Always remove hooks before washing, and replace any that have rusted.
+
+**How often should I wash curtains?**
+If you vacuum them once a month, every six months to a year is enough. Curtains near the kitchen or in homes with pets absorb smells faster, so wash them a little more often.

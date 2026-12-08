@@ -32,6 +32,7 @@ tips:
 picks: []
 related: [fabric-sofa, curtain, mattress]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-08
 ---
 
 ## Treat leather like skin
@@ -42,7 +43,31 @@ Leather is processed animal hide, so like our own skin it needs both **cleansing
 
 Faux leather (PU or PVC) does not need conditioning, but it is just as sensitive to alcohol and harsh cleaners. Wipe with mild soapy water and dry immediately, then finish with a dry cloth instead of conditioner. If the surface has started to peel, a cover or replacement is the realistic option.
 
+## First aid by stain
+
+| Stain | Do this right away | Do not |
+|---|---|---|
+| Water, drinks | Blot with a dry cloth | Rub, or dry with a hair dryer |
+| Oil, food | Blot with paper towels; if a mark remains, use mild soapy water | Pour on lots of water |
+| Body oil, hair marks | Wipe with mild soapy water, then condition right away | Wipe repeatedly with wet wipes |
+| Ballpoint, marker | Leave it and use a leather cleaner or a repair shop | Alcohol, erasers |
+
+If a water stain dries with a ring, wipe the whole panel evenly from seam to seam with a well-wrung damp cloth and let it dry in the shade. The ring often fades. On leather that absorbs water readily, test in a hidden spot first.
+
+## Condition more often in heating season
+
+Winter air is dry and heating blows straight onto the sofa, so leather loses its oils faster. If the surface looks chalky or feels rough under your hand, it is time to condition. Shorten the usual three-month cycle to two months in winter, and with hot floor heating, pay extra attention to the lower leather, which dries out first.
+
 ## FAQ
 
 **Can I use hand cream instead of conditioner?**
 Hand cream contains fragrance and water, which can leave marks. Leather conditioner is the safer choice.
+
+**My pet scratched it.**
+Light surface scratches can look less obvious after rubbing in a little leather conditioner with your finger. If the leather is gouged or torn, take it to a leather repair service. A throw over the sofa helps prevent it.
+
+**The leather smells.**
+Let it air in a well-ventilated shady spot, wipe with mild soapy water and let it dry fully. Spraying air freshener or fabric deodorizer directly can stain it.
+
+**The color has faded.**
+Sun-faded color does not come back with cleaning. Look into leather dye or a recoloring service, and move the sofa away from the window to stop further fading.

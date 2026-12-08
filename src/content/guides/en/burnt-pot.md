@@ -32,6 +32,7 @@ tips:
 picks: [basic-cleaners]
 related: [range-hood, cutting-board, electric-kettle]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-08
 ---
 
 ## Why baking soda?
@@ -42,7 +43,35 @@ Burnt residue is sugar and protein from food carbonized at high heat. Baking sod
 
 For thick burns that survive several rounds, try oxygen bleach. Fill the pot with hot water, dissolve 1–2 tbsp of sodium percarbonate and let it soak for an hour or more, then push with a spatula. Do not boil oxygen bleach; just dissolve it in hot water and leave it.
 
+## It depends on the material
+
+| Material | How to lift burnt marks | Avoid |
+|---|---|---|
+| Stainless steel | Boil with baking soda as above | Steel wool |
+| Aluminum | Boil plain water to loosen, then a soft scrubber | Baking soda and oxygen bleach (they darken it) |
+| Enamel | Boiling with baking soda is fine | Pouring cold water in suddenly, steel wool (they chip the coating) |
+| Cast iron | Boil plain water to loosen and push off with a spatula; dry over heat and rub on a thin layer of oil | Long soaks (it rusts) |
+| Earthenware | Boil baking soda water to loosen | Dish soap (it soaks into the pores), sudden cooling |
+| Nonstick | Soak in warm water and use a soft sponge | Boiling, abrasives |
+
+If you are not sure of the material, check the marking on the base or handle. A light pot that a magnet will not stick to is most likely aluminum.
+
+## When it does not come off
+
+- **The water did not cover the burnt area**: fill high enough to cover marks on the side walls too.
+- **You scraped before it cooled**: the burnt layer lifts as it cools, so wait until it is lukewarm.
+- **Too little baking soda**: use 2–3 tablespoons for a pot, or about 3 tablespoons per liter (quart) of water for a wide pan. Add a little more for thick marks.
+
 ## FAQ
 
 **I burned sugar or jam.**
 Burnt sugar dissolves quite well in plain boiling water. Try boiling with water alone first, then use baking soda for whatever is left.
+
+**The pot still smells burnt.**
+Boil baking soda water once more, or after cleaning, boil water with a splash of vinegar and pour it out. The smell fades.
+
+**The outside base is burnt yellow.**
+Put the pot inside a larger pot with water and baking soda and boil, and the outside grease loosens too. Without a larger pot, spread a baking soda paste, cover with plastic wrap overnight and wipe off.
+
+**Can I do this on an electric or induction cooktop?**
+Yes, the same way as on gas. Boil-overs can leave white marks on the glass top, so wipe them right away. For cooktop marks, see [cleaning a radiant or induction cooktop](/en/guides/induction/).

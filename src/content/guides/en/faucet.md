@@ -31,6 +31,7 @@ tips:
 picks: [basic-cleaners, starter-kit]
 related: [shower-head, bathroom-mirror, sink-drain]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-08
 ---
 
 ## Limescale and black grime
@@ -41,7 +42,31 @@ White marks on a faucet are minerals from tap water, and they dissolve in citric
 
 Kitchen faucets often have a layer of grease on top of the limescale. Wipe the grease off with a soapy sponge before spraying citric acid, so the acid reaches the scale directly and works much faster.
 
+## It depends on the finish
+
+| Finish | Citric acid | Tip |
+|---|---|---|
+| Chrome (shiny silver) | Fine to use | The most common finish. Follow the basic method |
+| Stainless steel (matte silver) | Fine to use | Wipe along the grain to avoid marks |
+| Matte black, gold, gunmetal | Briefly, test first | Leave no more than 10 minutes and rinse right away. Mild detergent alone is safest |
+| Nickel or brushed finishes | Briefly, test first | Abrasives ruin the brushed grain |
+
+If you are not sure of the finish, look up the model in the manual or on the manufacturer's website. Most list care instructions.
+
+## If the water sprays sideways
+
+If water sprays everywhere or the stream has thinned, the aerator at the tip is clogged with scale or grit. Unscrew it, soak it in citric acid solution for 30 minutes and scrub with a toothbrush, and it usually recovers. Take a photo as you remove the small parts inside so you can put them back in order.
+
 ## FAQ
 
 **The aerator will not unscrew.**
 If it has not been cleaned in a long time, it may be cemented in place by scale. Wrap the tip in a citric-acid paper towel for 30 minutes, then grip it with a rubber glove so your hand does not slip.
+
+**There are brown, rust-like spots on the faucet.**
+Brown spots on chrome are usually iron from the water or marks transferred from other metal, and citric acid removes them. If they will not come off and the surface is lifting or peeling, the metal under the plating is corroding and it may be time to replace it.
+
+**There is black grime in the gap under the handle.**
+Water sits there, so mold grows easily. Scrub with a toothbrush and dish soap, wipe the gap with a cotton swab and let it dry.
+
+**It leaks when I lift the lever.**
+That is not a cleaning problem; the cartridge inside is worn. Contact your building manager or a plumber.
