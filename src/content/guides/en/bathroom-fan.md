@@ -32,6 +32,7 @@ tips:
 picks: [starter-kit]
 related: [silicone-mold, tile-grout, shower-glass]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-10
 ---
 
 ## The fan decides whether mold returns
@@ -42,7 +43,24 @@ Bathroom mold ultimately comes down to **how quickly moisture leaves the room**.
 
 Along with moisture, a bathroom fan pulls in towel lint, hair and cosmetic powder. Mixed with humidity, this dust sticks to the cover slats and will not come off with a dry cloth. Taking the cover off and washing it is the most reliable approach.
 
+## Do not switch it off in winter
+
+Many people turn the fan off in winter because the bathroom feels cold, but that is when condensation is worst. Warm steam meets the cold ceiling and walls, droplets form, and black mold appears in the ceiling corners. Run the fan for 20–30 minutes after showering and keep the bathroom door closed meanwhile so the steam does not spread through the home. For heavy condensation, see [preventing condensation mold](/en/magazine/condensation-mold/).
+
+## If neighbors' smells come in
+
+In apartment buildings where several units share a ventilation duct, cigarette or cooking smells from other homes can flow back in while your fan is off. A **backdraft damper** inside the fan opens only when air goes out and closes when it tries to come in. Ask your building management first; some buildings help with installation.
+
 ## FAQ
 
 **Does running the fan a lot cost much?**
 Bathroom fans use relatively little power. Running one for 30–60 minutes after a shower is well worth it compared with the effort of cleaning mold.
+
+**The cover rattles after I put it back.**
+Usually only one clip has caught or the cover is crooked. Take it off and squeeze both clips evenly as you refit it. If it still rattles, the fan or motor may be the issue.
+
+**When should I replace a stick-on filter on the cover?**
+When it turns gray with dust, usually every one to three months. Left too long, the filter itself blocks the airflow.
+
+**Is a window-mounted fan cleaned the same way?**
+Yes. Switch it off, remove the cover and wash it in the same order. The outer flap collects rain and dust, so wipe it with a damp cloth.

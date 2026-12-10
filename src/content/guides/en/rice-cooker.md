@@ -34,6 +34,7 @@ tips:
 picks: []
 related: [microwave, electric-kettle, airfryer]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-10
 ---
 
 ## The real cause of rice smells
@@ -44,7 +45,30 @@ If rice smells sour or musty, suspect **the lid** before the pot. Every time you
 
 The rubber gasket of a pressure rice cooker hardens and loosens over time from constant steam and pressure. If you hear steam escaping while cooking or the rice does not taste as good, it is time for a new gasket. Many manufacturers suggest replacing it roughly once a year; check your manual.
 
+## Wash the inner pot by material
+
+| Inner pot | Tip |
+|---|---|
+| Nonstick | A soft sponge and dish soap only. For stuck rice, soak in water first, then wipe |
+| Stainless steel | Stuck-on marks can be soaked with water and baking soda, then wiped |
+| Ceramic or clay | It can crack if dropped or filled with cold water while hot. Let it cool before washing |
+
+White marks inside the pot are dried minerals and starch from the water. Wiping with water and a splash of vinegar, then rinsing well, removes most of them.
+
+## Keep warm only briefly
+
+Long keep-warm times turn rice yellow and let the smell soak into the lid and gasket. Many manufacturers suggest keeping rice warm for no more than about half a day. Portion rice you will not finish into single servings and freeze it right after cooking; it tastes better and the cooker smells less.
+
 ## FAQ
 
 **The coating on my inner pot is peeling. Can I keep using it?**
 A peeling pot makes rice stick and is harder to clean. Most manufacturers sell inner pots separately, so we recommend replacing it.
+
+**My new rice cooker smells.**
+Before first use, wash the inner pot and lid parts and run the auto-clean once or twice. The new-appliance smell goes away.
+
+**Rice on keep-warm has turned yellow.**
+It has changed color from being heated for a long time. It is not harmful, but it tastes worse, so shorten the keep-warm time. A dirty lid makes it happen faster, so check the steam vent and gasket too.
+
+**There are burnt marks on the heating plate.**
+Unplug, let it cool and wipe with a dry cloth. Do not apply water or detergent directly, and contact a service center for marks that will not come off.

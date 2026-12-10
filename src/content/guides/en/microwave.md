@@ -33,6 +33,7 @@ tips:
 picks: []
 related: [drum-washer, window-screen]
 publishedAt: 2026-09-27
+updatedAt: 2026-12-10
 ---
 
 ## Why steam cleaning works
@@ -43,6 +44,19 @@ Most microwave stains are oil and sauce splatters that have been reheated over a
 
 If hard spots are still stuck to the ceiling after steaming, repeat the process once more. The second time, add 1 tsp of baking soda to the lemon water to loosen grease further. Anything that still will not budge may be discoloration of the coating itself, so do not scrape it.
 
+## Match it to your appliance
+
+| Appliance | Tip |
+|---|---|
+| Standard microwave | Follow the basic method above |
+| Flatbed (no turntable) | The floor does not come out. Wipe it directly after steaming and dry it so no water pools |
+| Convection or grill combo | The oven function bakes grease on hard. Let it cool fully, steam twice, and keep water off the ceiling heater |
+| Steam oven | If it has a self-clean mode, use that first as the manual describes |
+
+## Why the door edge matters
+
+Food buildup where the door meets the body can stop the door closing tightly. The door needs to seal properly for safe operation, so wipe the inner door edge and the front of the cavity every time you clean. If the door is bent or does not close well, stop using it and contact a service center.
+
 ## FAQ
 
 **Do I need to do this often if I use it daily?**
@@ -50,3 +64,12 @@ Wipe with a dry cloth after each use and steam clean once a week. That is plenty
 
 **Will it smell of vinegar?**
 Leave the door open for about 10 minutes and the smell fades. If you dislike it, use lemon.
+
+**There are small rust spots inside.**
+Rust forms where the coating is scratched or chipped. Small spots can be wiped dry and the microwave used with care, but if the rust spreads or a hole appears, contact a service center or replace it.
+
+**The square panel on the side is burnt black.**
+That is the waveguide cover, and grease splatter on it has burnt. Using it burnt can cause sparks. The cover is sold as a part, so have it replaced.
+
+**Food smells linger even after a day.**
+Leave a small bowl of baking soda inside with the door closed overnight to absorb the smell. Take it out the next day and do one more lemon steam.

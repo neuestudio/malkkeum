@@ -32,6 +32,7 @@ tips:
 picks: [basic-cleaners]
 related: [range-hood, induction, tile-grout]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-10
 ---
 
 ## Why kitchen wall grease gets sticky
@@ -42,7 +43,30 @@ Cooking fumes turn into tiny droplets of oil that settle on nearby walls. At fir
 
 Grease that has built up for months may not come off in one go. Spray the solution and **cover with plastic wrap for 20–30 minutes** to soften it further. If some still remains, dissolve oxygen bleach in warm water and use it the same way, wearing rubber gloves.
 
+## It depends on the wall finish
+
+| Finish | Tip |
+|---|---|
+| Glossy tile | Follow the basic method above |
+| Matte or stone-look tile | Detergent lingers in the tiny pores. Do one more rinse wipe and avoid acidic cleaners |
+| Tempered glass panel | After cleaning, wipe with a dry microfiber cloth in one direction to remove streaks. No abrasives |
+| Stainless steel panel | Wipe along the grain to avoid marks |
+| Wallpaper or paint | Do not spray water; dab with a well-wrung cloth and a little detergent |
+
+## If the grout has turned yellow
+
+Grout is cement-based, so grease soaks in and stains it yellow. If color remains after cleaning, mix oxygen bleach with warm water into a paste, spread it on the grout, scrub with a toothbrush after 20 minutes and rinse. It works best on white grout. Staining that still remains has gone deep into the grout, and a grout coating or regrouting is the faster fix. Bathroom grout care is covered in [cleaning bathroom tile grout](/en/guides/tile-grout/).
+
 ## FAQ
 
 **Should I clean the hood filter too?**
 Yes. If the wall is greasy, the hood filter will be too. Doing [range hood filter degreasing](/en/guides/range-hood/) on the same day finishes the kitchen in one go.
+
+**Peeling off a grease guard sheet left sticky residue.**
+Rub a little cooking oil into the adhesive and leave it a few minutes; it will roll off under your finger. Then wipe the oil away with the cleaning solution.
+
+**The wall looks white and streaky after cleaning.**
+Baking soda or detergent was left behind. Wipe two or three more times with a cloth dipped in clean water and wrung out well, then finish with a dry cloth.
+
+**Can I use a store-bought degreaser?**
+Yes. Most kitchen degreasers are alkaline and work the same way. Follow the labeled contact time and keep them off aluminum and coated surfaces.
