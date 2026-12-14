@@ -7,7 +7,7 @@ target: appliance
 difficulty: medium
 duration: 60
 frequency: Every 2 weeks in cooling season
-season: [summer, autumn]
+season: [summer, autumn, winter]
 materials: [A few drops of mild dish soap]
 tools: [Vacuum brush attachment, Soft brush, Shower head, Dry towel]
 steps:
@@ -34,6 +34,7 @@ tips:
 picks: [starter-kit]
 related: [curtain, window-rail, fridge]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-14
 ---
 
 ## Why filter cleaning matters
@@ -44,7 +45,31 @@ The filter catches dust before room air enters the unit. When it clogs, air flow
 
 When the cooling season ends, **dry the inside** along with cleaning the filter. Leaving moisture inside for months brings a strong smell back the first time you use it next summer. See [how to clean and store your air conditioner](/en/magazine/aircon-storage/) for a full checklist.
 
+## If you heat with it in winter
+
+If you heat with a heat-pump air conditioner or a ceiling cassette unit, the filter still needs cleaning in winter. Heating produces little condensation, so mold is less of a worry, but dust buildup weakens airflow and raises power use. While it is in use, dust the filter every two weeks as in summer. Water dripping from the outdoor unit in winter is normal defrosting. Just make sure snow is not piling up around the unit and blocking its airflow.
+
+## Where the filter is by unit type
+
+| Type | Filter location | Tip |
+|---|---|---|
+| Wall-mounted | Behind the front panel | Lift the panel fully until it holds, then slide the filter out |
+| Floor-standing | Back or lower side | Pull the unit slightly away from the wall to reach it |
+| Ceiling cassette | Inside the ceiling grille | The grille is heavy; do it with two people on a stable ladder |
+| Window unit | Front grille on the indoor side | Open the grille and pull the filter up |
+
+Some units have extra fine-dust or deodorizing filters besides the main one. Washing these ruins them, so replace them on the schedule in the manual.
+
 ## FAQ
 
 **Is it the same for floor-standing units?**
 Yes, only the filter location differs. On most floor-standing units the filter is low on the back or side. Check the manual.
+
+**It still smells after cleaning the filter.**
+Mold has grown on the coil or blower fan behind the filter. Filter cleaning does not reach them, so if the smell stays even after running the fan to dry it, book a professional deep clean.
+
+**Can I use an air conditioner cleaning spray?**
+Some sprays are made for the coil surface, but they cannot clean the fan or drip tray and can leave foam behind. Check the manufacturer's manual before using one.
+
+**The filter is torn.**
+A torn filter lets dust straight into the unit. Replacement filters for your model are sold through service centers or the manufacturer's parts store.

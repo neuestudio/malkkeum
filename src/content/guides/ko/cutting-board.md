@@ -1,5 +1,5 @@
 ---
-title: 도마 김치 얼룩·비린내 없애는 법 — 플라스틱·나무 도마 세척과 살균
+title: 도마 김치물 빼는 법 — 플라스틱 도마 김치 얼룩·나무 도마 비린내 세척과 살균
 summary: 플라스틱 도마는 과탄산소다로, 나무 도마는 굵은소금과 레몬으로. 재질에 맞게 관리해야 오래 써요.
 description: 플라스틱 도마에 밴 김치 물 얼룩과 생선 비린내 없애는 법, 나무 도마 세척과 건조, 과탄산소다·햇볕 살균, 칼자국이 깊어졌을 때 교체 시기까지 정리했어요.
 space: kitchen
@@ -48,7 +48,7 @@ kit:
       id: rubber-gloves
 picks: [basic-cleaners]
 related: [sink-drain, burnt-pot, microwave]
-updatedAt: 2026-12-07
+updatedAt: 2026-12-14
 publishedAt: 2026-09-30
 ---
 

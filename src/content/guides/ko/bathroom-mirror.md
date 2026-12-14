@@ -1,5 +1,5 @@
 ---
-title: 욕실 거울 물때 지우기
+title: 욕실 거울 물때 안 지워질 때 — 구연산 키친타월 팩으로 하얀 얼룩 지우기
 summary: 하얗게 번진 물 자국은 구연산수로 불리고 극세사로 닦으면 끝나요. 거울 가장자리만 조심하세요.
 description: 욕실 거울의 하얀 물때와 비누 자국을 구연산으로 지우는 방법. 키친타월 팩, 닦는 순서, 거울 가장자리 흑변 주의사항과 예방법을 정리했어요.
 space: bathroom
@@ -53,7 +53,7 @@ kit:
 picks: [basic-cleaners]
 related: [faucet, shower-head, silicone-mold]
 publishedAt: 2026-09-30
-updatedAt: 2026-12-08
+updatedAt: 2026-12-14
 ---
 
 ## 물때와 비누 때는 달라요

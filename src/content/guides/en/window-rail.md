@@ -7,7 +7,7 @@ target: screen
 difficulty: medium
 duration: 40
 frequency: Every season
-season: [spring, autumn]
+season: [spring, autumn, winter]
 materials: [A few drops of dish soap, 500 ml (2 cups) water]
 tools: [Vacuum crevice tool, Paintbrush or detail brush, Spray bottle, Wooden chopstick, Wet wipes or cloth]
 steps:
@@ -34,6 +34,7 @@ tips:
 picks: [starter-kit]
 related: [window-screen, curtain, shoe-cabinet]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-14
 ---
 
 ## Order is everything
@@ -44,7 +45,33 @@ The most common mistake is **spraying water first**. Dust and sand in the track 
 
 Mold on window frames is usually caused by winter condensation. If it keeps coming back after cleaning, reducing condensation comes first: ventilate often, add condensation strips to the frame or place absorbent pads under the window. See [how to prevent winter condensation and mold](/en/magazine/condensation-mold/) for more.
 
+## Water pools in the tracks in winter
+
+Condensation that forms on winter mornings runs straight down into the tracks. Mixed with dust it turns into black mold, and on very cold days it can freeze and make the window stiff.
+
+- When you wipe the window dry in the morning, soak up the water in the track with a dry cloth too.
+- Check once a month that the drain holes at the ends of the track are clear. Water needs a way out so it does not pool.
+- If ice stops the window opening, do not force it; you can damage the rollers or lock. It thaws once the room warms up.
+
+## By frame material
+
+| Material | Safe to use | Avoid |
+|---|---|---|
+| Aluminum | Dish soap solution, diluted rubbing alcohol | Bleach (discolors) |
+| PVC (vinyl) | Dish soap solution | Thinner, acetone (they melt the surface), abrasives |
+| Wood | Well-wrung or dry cloth | Spraying water or leaving it wet |
+
+## If the window is hard to slide
+
+A heavy-sliding window is usually caused by grit in the track. If it is still stiff after cleaning, the bottom rollers are worn or misaligned. Depending on the product, there is a roller height adjustment screw on the lower side of the sash; check the manual, and if there is none or you are unsure, ask your building manager or a window specialist.
+
 ## FAQ
 
 **Do I really need to do this in autumn?**
 Autumn is the last chance before you close the windows for winter. Dust left in the track mixes with condensation over winter and mold spreads easily.
+
+**The caulk on the window frame has mold too.**
+That needs separate treatment from the track. A gel mold remover works best on caulk, the same way as [removing black mold from bathroom silicone](/en/guides/silicone-mold/). Keep the remover off aluminum frames.
+
+**When should I replace masking tape in the tracks?**
+Every season. Left too long, the adhesive leaves a sticky residue in the track. Rub any residue with a little cooking oil to loosen it, then wipe with detergent.

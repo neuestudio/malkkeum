@@ -1,5 +1,5 @@
 ---
-title: How to Clean a Rug or Carpet
+title: How to Clean an Area Rug at Home — Dust, Hair, Spills and Odors
 summary: Vacuum in two directions, and blot stains instead of rubbing. The basics for keeping a rug clean for years.
 description: Clean dust, hair, drink stains and odors from rugs and carpets. Vacuuming technique, blotting stains, deodorizing with baking soda and cautions by material.
 space: living
@@ -32,6 +32,7 @@ tips:
 picks: []
 related: [fabric-sofa, mattress, curtain]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-14
 ---
 
 ## Rugs hold more than you think
@@ -49,7 +50,30 @@ A rug catches floor dust, hair, crumbs and pet fur. It helps keep dust out of th
 
 If you live with pets, also see [cleaning a home with pets](/en/magazine/pet-home-cleaning/).
 
+## It depends on the material
+
+| Material | Traits | Tip |
+|---|---|---|
+| Polyester, acrylic | The most common synthetics | Easy to spot clean and quick to dry |
+| Cotton | Often machine washable | Wash cold; hot water and dryers shrink it |
+| Wool | Sensitive to heat and alkali | Mild or wool detergent only; send large stains to a professional |
+| Shag, microfiber | Fibers tangle easily | Brush the pile up once it is fully dry |
+| Jute, rattan | Damaged by water | Water leaves brown stains or shrinks it. Dry cleaning methods only |
+
+## Check under the rug too
+
+With underfloor heating in winter, heat and moisture get trapped between the rug and the floor. Lift the rug once a month to wipe and dry the floor underneath. Rubber-backed rugs left down a long time can also yellow vinyl flooring. For the floor itself, see [cleaning sticky, grimy vinyl floors](/en/guides/vinyl-floor/).
+
 ## FAQ
 
 **Can I use a steam cleaner?**
 On synthetic rugs, brief use is fine, but wool rugs can shrink with heat and moisture. Always dry thoroughly afterwards.
+
+**Can I use a large laundromat machine?**
+Yes, for cotton or synthetic rugs whose care label allows washing. Wool, jute and rubber-backed rugs can lose their shape or the backing can crumble, so a professional is safer.
+
+**My new rug keeps shedding.**
+New rugs shed short fiber trimmings for a while. Vacuuming often for the first few weeks reduces it. Pulling loose strands can unravel the pile, so snip them with scissors instead.
+
+**Pet urine smell keeps coming back.**
+It has usually soaked through to the floor underneath. Lift the rug and clean the floor too, treat with an enzyme cleaner and dry completely so the smell does not return.

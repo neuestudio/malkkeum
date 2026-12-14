@@ -32,6 +32,7 @@ tips:
 picks: []
 related: [fabric-sofa, curtain, shoe-cabinet]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-14
 ---
 
 ## What dust mites love
@@ -42,7 +43,33 @@ House dust mites feed on dead skin and thrive in **warm, humid places**. A mattr
 
 Old sweat stains are body oils that have oxidized and turned yellow. If mild detergent does not lift them, use a fabric stain remover as directed and dab in several short rounds. Pouring on a lot at once makes the stain spread into a ring.
 
+## It depends on the mattress
+
+| Type | Care | Avoid |
+|---|---|---|
+| Innerspring | Rotate head to foot every three months; flip if double-sided | Holding a steamer in one spot |
+| Memory foam, latex | Wash the cover; air the foam in the shade | Soaking with water, direct sunlight (it breaks latex down) |
+| Topper | Wash the removable cover; shake out and air the core often | Machine washing the whole thing (check the label) |
+| Folding floor mattress | Stand it up each morning to release moisture from the underside | Leaving it flat on the floor |
+
+## Watch for moisture in winter
+
+In winter, heated mats or electric blankets go on top of the mattress, and windows stay closed, so moisture has little chance to escape. Sweat soaking into a mattress warmed all night creates conditions that dust mites and mold love. In the morning, switch off the heated mat and pull back the bedding and mat for at least 30 minutes. Care for heated mats is covered in [cleaning and checking heated mats and electric blankets](/en/guides/heated-mat/).
+
+## Do you need a mattress vacuum?
+
+Bedding vacuums use a beating head and a small nozzle to make it easier to pull dust from between fibers. What matters most, though, is vacuuming **slowly and often**. A regular vacuum with an upholstery brush works too if you move it three to four seconds per stroke.
+
 ## FAQ
 
 **Does sunlight kill dust mites?**
 Sun and airflow reduce moisture, making life hard for mites. If moving the mattress outside is impractical, opening the windows and drying it with a fan is effective too.
+
+**What about a child's urine accident?**
+Blot as much as you can with a dry towel right away, dab with cold water and mild detergent, then dab again with clean water. Once fully dry, sprinkle baking soda to remove the smell. If it happens often, a waterproof cover is the surest fix.
+
+**There is blood on it.**
+Always use cold water; hot water sets blood. Dab it out with a towel dampened in cold water, and for what remains, test hydrogen peroxide on the lower side first, then use it a little at a time.
+
+**How often should I clean under the bed frame?**
+Vacuum under it once a month. Dust under the bed gets stirred up every time you get in and out.
