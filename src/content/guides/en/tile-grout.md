@@ -33,6 +33,7 @@ tips:
 picks: [mold-remover]
 related: [silicone-mold, bathroom-mirror, toilet-stain]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-15
 ---
 
 ## Two kinds of grout grime
@@ -43,7 +44,34 @@ Grout looks dirty for two reasons. **Gray or yellowish grime** is soap scum from
 
 Citric acid is popular for bathrooms, but it does not suit cement-based grout. Acid slowly dissolves cement, roughening the surface, and those rough pits let grime and mold in more easily. Even when using citric acid on tile surfaces for limescale, rinse it off grout lines right away.
 
+## Walls and floors get different grime
+
+| Spot | Typical grime | What to focus on |
+|---|---|---|
+| Wall grout | Soap scum from shampoo splashes, mold near the top | Apply and rinse from top to bottom |
+| Floor grout | Gray grime of soap, hair and dead skin | A long-handled grout brush for large floors |
+| Where wall meets floor | Water pools, so mold grows here most | Mold remover first; if it is caulk, follow the silicone guide |
+| Around the tub and sink | Limescale and soap scum together | Remove the soap scum with baking soda first |
+
+Clean walls from top to bottom so grime running down does not land on areas you have already cleaned. If the corner between wall and floor is sealed with caulk, see [removing black mold from bathroom silicone](/en/guides/silicone-mold/).
+
+## How often is enough
+
+- **Daily**: squeegee the walls and floor after showering
+- **Every two weeks**: lift soap scum with baking soda paste
+- **As soon as black spots appear**: treat just that area with mold remover. Once it spreads, it is much harder to remove.
+
+## When the color will not come back
+
+If yellow or black color stays after cleaning, the grout itself is stained. You have three options. **A grout marker** paints over it like a pen and whitens it instantly, but it wears off quickly on floors that get walked on. **A grout sealer** goes on clean grout to keep grime from soaking in; it does not hide stains that are already there. **Regrouting** means scraping out the old grout and filling it fresh. It lasts longest, and most people hire a professional for it.
+
 ## FAQ
 
 **Can I use an electric scrubber or drill brush?**
 Yes, it makes large floors much easier. Just use a medium setting; very stiff bristles held too long can wear the grout down.
+
+**Can I clean grout with oxygen bleach?**
+Yes. Mix oxygen bleach with warm water into a paste and spread it on the grout to help lift yellowed grime. Leave it about 30 minutes, scrub and rinse well. For black mold, a chlorine remover still works better.
+
+**Can I use a steam cleaner?**
+It helps loosen soap scum. Steam alone will not remove mold stains inside the grout, though, and cracked or loose grout can be damaged further by the heat.
