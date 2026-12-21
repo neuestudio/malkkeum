@@ -1,7 +1,7 @@
 ---
 title: How to Clean a Rice Cooker Gasket and Steam Vent
 summary: If your rice smells off, the lid is usually to blame, not the pot. Clean the steam vent and rubber gasket properly and the flavor comes back.
-description: Remove and wash a rice cooker's inner lid, rubber gasket and steam vent, use the auto-clean function, care for the inner pot coating and keep water off the heating plate.
+description: Remove and wash a rice cooker's inner lid, rubber gasket (washer or seal) and steam vent, use auto-clean, care for the inner pot and keep water off the heating plate.
 space: kitchen
 target: appliance
 difficulty: easy
@@ -34,7 +34,7 @@ tips:
 picks: []
 related: [microwave, electric-kettle, airfryer]
 publishedAt: 2026-09-30
-updatedAt: 2026-12-10
+updatedAt: 2026-12-21
 ---
 
 ## The real cause of rice smells

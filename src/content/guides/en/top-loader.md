@@ -53,3 +53,6 @@ A top-loader can fill its tub completely, so **soaking in warm water and lifting
 
 **The residue never stops coming.**
 If the machine has not been cleaned in a long time, one round will not be enough. If residue still appears after three rinses, stop for the day and repeat a few days later. The second round releases much less.
+
+**How do I fill a top-loader with water only?**
+If your machine has a **tub clean cycle**, use it. It fills to the highest level and handles the soak for you. If not, choose a normal or soak cycle, set the water level to maximum, turn rinse and spin off so only **wash** is selected, and press start. Once the tub is full and starts to turn, press pause. Button names and order differ by brand, so check the "wash only" or "fill" section of your manual.

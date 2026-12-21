@@ -1,7 +1,7 @@
 ---
-title: 욕실 타일 줄눈 때 제거
+title: 욕실 타일 줄눈 때·비누 때 제거 — 검은 곰팡이와 회색 때 지우는 법
 summary: 비누 때는 베이킹소다로, 검은 곰팡이는 젤형 제거제로. 줄눈에는 산성 세제를 자주 쓰지 마세요.
-description: 욕실 바닥과 벽 타일 줄눈의 검은 때와 곰팡이 제거 방법. 베이킹소다 페이스트, 젤형 곰팡이 제거제, 줄눈 브러시 사용법과 산성 세제 주의사항을 정리했어요.
+description: 욕실 바닥과 벽 타일 줄눈의 비누 때, 검은 때와 곰팡이 제거 방법. 베이킹소다 페이스트, 젤형 곰팡이 제거제, 줄눈 브러시 사용법과 산성 세제 주의사항을 정리했어요.
 space: bathroom
 target: surface
 difficulty: hard
@@ -54,7 +54,7 @@ kit:
 picks: [mold-remover]
 related: [silicone-mold, bathroom-mirror, toilet-stain]
 publishedAt: 2026-09-30
-updatedAt: 2026-12-15
+updatedAt: 2026-12-21
 ---
 
 ## 줄눈 때는 두 종류예요
