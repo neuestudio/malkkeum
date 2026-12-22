@@ -12,7 +12,7 @@ const ko = lang === 'ko';
 
 <Base lang={lang} title={s.footer.about} description={ko ? '말끔레시피는 쉬운 청소부터 어려운 청소까지 단계별로 정리한 청소 가이드 플랫폼이에요. 말끔레시피가 콘텐츠를 만드는 원칙을 소개해요.' : 'Malkkeum Recipe is a cleaning guide platform with step-by-step instructions for every job, from quick wipes to the tough ones.'}>
   <section class="wrap page-top split">
-    <h1 class="label">{s.footer.about}</h1>
+    <h1 class="label">{ko ? '말끔레시피 소개' : 'About Malkkeum Recipe'}</h1>
     {
       ko ? (
         <p class="lead">
@@ -36,6 +36,10 @@ const ko = lang === 'ko';
             <p>
               말끔레시피는 집 안 곳곳의 청소 방법을 한곳에 모은 청소 가이드 플랫폼이에요. 전자레인지처럼 5분이면 끝나는 청소부터, 방충망·세탁조·소파
               묵은때처럼 어디서부터 손대야 할지 막막한 청소까지 다뤄요.
+            </p>
+            <p>
+              이름은 '말끔'과 '레시피'를 합친 말이에요. 요리 레시피를 보고 순서대로 따라 하듯, 청소도 재료와 순서만 알면 누구나 말끔하게 끝낼 수 있다는
+              뜻을 담았어요. 영문 이름은 Malkkeum Recipe이고, 사이트 주소는 malkkeumi.com이에요.
             </p>
             <h2>운영</h2>
             <p>
@@ -77,6 +81,10 @@ const ko = lang === 'ko';
             <p>
               Malkkeum Recipe collects cleaning methods for every corner of the home, from a five-minute microwave wipe to window screens, washing machine drums and
               stubborn sofa stains.
+            </p>
+            <p>
+              "Malkkeum" is Korean for spotless and tidy. Just as you follow a recipe step by step in the kitchen, anyone can get a clean home once they know the
+              supplies and the order. In Korean the site is called 말끔레시피, and it lives at malkkeumi.com.
             </p>
             <h2>Who runs Malkkeum Recipe</h2>
             <p>

@@ -65,6 +65,7 @@ const jsonLd = [
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: s.siteName,
+    alternateName: lang === 'ko' ? ['말끔 레시피', 'Malkkeum Recipe'] : ['말끔레시피', 'Malkkeum'],
     url: new URL(path(lang), Astro.site).toString(),
     logo: new URL('/favicon.svg', Astro.site).toString(),
     email: site.CONTACT_EMAIL,
@@ -74,6 +75,7 @@ const jsonLd = [
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: s.siteName,
+    alternateName: lang === 'ko' ? ['말끔 레시피', 'Malkkeum Recipe', 'malkkeumi'] : ['말끔레시피', 'Malkkeum', 'malkkeumi'],
     url: new URL(path(lang), Astro.site).toString(),
     inLanguage: lang,
     potentialAction: {
@@ -112,7 +114,7 @@ const jsonLd = [
   }
 
   <section class="wrap section split">
-    <p class="label">{s.siteName}</p>
+    <h1 class="label">{s.siteName}</h1>
     <p class="lead">
       {s.intro[0]} <span class="dim">{s.intro[1]}</span>
     </p>
