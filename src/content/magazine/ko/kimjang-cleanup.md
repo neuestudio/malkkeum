@@ -3,7 +3,6 @@ title: 김장 후 고춧가루 얼룩·김치통 냄새 없애는 법 — 김장
 summary: 김장보다 힘든 게 뒷정리예요. 붉게 물든 도마와 통, 고무장갑, 온 집에 밴 냄새까지 순서대로 정리했어요.
 description: 김장 후 도마·그릇에 밴 고춧가루 얼룩과 매트·장판에 든 붉은 김치 물 빼는 법, 김치통 재질별 냄새 빼기, 김장 매트 세척과 보관, 김장 쓰레기 분리배출까지 정리했어요.
 kind: season
-featured: true
 season: [autumn, winter]
 related: [cutting-board, sink-drain, fridge]
 publishedAt: 2026-09-30

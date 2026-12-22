@@ -3,6 +3,7 @@ title: Year-End Deep Cleaning Order — One Hour a Day for 7 Days, From Declutte
 summary: Cram a deep clean into one day and you run out of steam. Start by decluttering, then take one area a day from top to bottom, and it is done within a week.
 description: "A year-end deep cleaning order and 7-day plan: declutter, high places, kitchen, bathroom, windows, bedroom, entryway and floors, plus safety checks and winter tips."
 kind: season
+featured: true
 season: [winter]
 sheet:
   title: Malkkeum Recipe Year-End Deep Clean 7-Day Checklist
