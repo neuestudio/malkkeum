@@ -24,7 +24,7 @@ steps:
   - title: Scrape and wipe
     body: Scrape the paste off with a silicone spatula and wipe with a damp, well-wrung cloth. Spray citric acid or vinegar water on any white residue; it fizzes and wipes away easily. Finish with a dry cloth.
   - title: Clean the racks and put them back
-    body: Scrub the soaked racks with a soft sponge, rinse, dry completely and slide them back in. Finally, run the empty oven at 200°C (about 400°F) for around 10 minutes with a window open to drive off moisture and smell.
+    body: Scrub the soaked racks with a soft sponge, rinse, dry completely and slide them back in. Wipe the inside so no cleaner or paste is left, and let it dry completely. For heat drying or self-clean, follow the manual for your oven model.
 cautions:
   - Steel wool and metal blades strip oven coatings and enamel. Use only silicone or plastic tools and soft sponges.
   - Never spray water or cleaner onto the heating element, fan or temperature sensor. It can cause damage or electric shock.
@@ -36,6 +36,7 @@ tips:
   - For combination microwave ovens, steam with lemon water first so grease softens and wipes off more easily.
 related: [microwave, airfryer, range-hood]
 publishedAt: 2026-12-24
+updatedAt: 2026-12-26
 ---
 
 After a season of baking cakes and roasting meat, the oven floor ends up with blackened grease. Leave it and use the oven again, and the burnt smell gets into food and the oven smokes. The key to oven grease is **softening and dissolving it rather than scrubbing hard**.
@@ -80,7 +81,7 @@ Whichever you have, **the manual's steps and times come first**. Self-clean can 
 
 ## If it still smells after cleaning
 
-A smell the first time you turn it on is usually leftover paste or cleaner warming up. Wipe once more with a damp cloth and run the empty oven at 200°C (about 400°F) for 10–15 minutes with the door open to burn it off. If a burnt smell continues, grease may have burnt behind the heater or fan, so have it checked by a service center.
+A smell the first time you turn it on is usually leftover paste or cleaner warming up. Wipe once more with a damp cloth so no cleaner or paste is left, and let it dry completely. If you want to heat the oven to clear the smell, follow the manual for your oven model; some models must be heated with the door closed. If a burnt smell continues, grease may have burnt behind the heater or fan, so have it checked by a service center.
 
 ## FAQ
 
