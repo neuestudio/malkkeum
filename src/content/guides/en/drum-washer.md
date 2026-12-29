@@ -1,7 +1,7 @@
 ---
 title: How to Clean a Front-Load Washer — Method, Frequency, Supplies
 summary: Musty laundry and black flakes on clothes? Clean the door seal, detergent drawer and drain filter, then run a drum clean.
-description: How to clean a front-loading washing machine, how often to do it and which cleaner to use. Covers the door seal, detergent drawer, drain filter and drum cycle.
+description: How to clean a front-loading washer, how often and with which cleaner, what to do without cleaner, plus the door seal, detergent drawer, drain filter and drum cycle.
 space: window
 target: appliance
 difficulty: hard
@@ -35,6 +35,7 @@ tips:
 picks: [washer-tub-cleaner]
 related: [window-screen, microwave]
 publishedAt: 2026-09-28
+updatedAt: 2026-12-29
 ---
 
 ## Why a drum clean matters
@@ -61,3 +62,14 @@ If laundry starts to smell or black bits appear, clean right away regardless of 
 | Citric acid | Limescale | Weak on mold; use on a separate day |
 
 If you are starting out, **one oxygen-based washer cleaner** is all you need. See the buying guide below for how to choose.
+
+## FAQ
+
+**What if I have no washer cleaner?**
+Running an empty drum clean cycle with hot water still flushes out some loose residue. The door seal, detergent drawer and drain filter can all be cleaned with dish soap following the steps above, so do those today and clean the drum once you have a cleaner. Never use regular laundry detergent for a drum clean; the foam can overflow or trigger an error.
+
+**Can I use baking soda?**
+Baking soda only takes the edge off smells and is weak at removing mold and detergent residue. Oxygen bleach or an oxygen-based washer cleaner works better. Baking soda and vinegar together neutralize each other and do almost nothing.
+
+**My model has no drum clean cycle.**
+Choose the hottest setting on a cotton or standard cycle, add an extra rinse and run it empty. Temperatures and cycle names differ by model, so check the drum care section of your manual first.

@@ -1,7 +1,7 @@
 ---
-title: 전기히터·온풍기 처음 켤 때 타는 냄새 날 때 — 켜기 전 먼지 청소
+title: 전기히터·온풍기·라디에이터 냄새 날 때 — 처음 켤 때 탄내와 켜기 전 먼지 청소
 summary: 겨울 첫 가동 때 나는 타는 냄새는 대부분 쌓인 먼지가 타는 냄새예요. 켜기 전에 20분만 먼지를 털어 주세요.
-description: 전기히터·온풍기·오일 라디에이터를 처음 켤 때 나는 타는 냄새의 원인과 켜기 전 먼지 청소 순서, 코드 점검, 바로 끄고 점검받아야 하는 냄새를 정리했어요.
+description: 전기히터·온풍기·오일 라디에이터를 처음 켤 때 나는 타는 냄새·탄내의 원인과 켜기 전 먼지 청소 순서, 코드 점검, 바로 끄고 점검받아야 하는 냄새를 정리했어요.
 space: living
 target: appliance
 difficulty: easy
@@ -55,7 +55,7 @@ kit:
       id: dish-soap
 picks: [starter-kit]
 related: [aircon-filter, curtain, blinds]
-updatedAt: 2026-11-19
+updatedAt: 2026-12-29
 publishedAt: 2026-10-20
 ---
 

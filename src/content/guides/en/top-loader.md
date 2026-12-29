@@ -35,6 +35,7 @@ tips:
 picks: [washer-tub-cleaner]
 related: [drum-washer, window-screen, mattress]
 publishedAt: 2026-09-30
+updatedAt: 2026-12-29
 ---
 
 ## How it differs from a front-loader
@@ -56,3 +57,6 @@ If the machine has not been cleaned in a long time, one round will not be enough
 
 **How do I fill a top-loader with water only?**
 If your machine has a **tub clean cycle**, use it. It fills to the highest level and handles the soak for you. If not, choose a normal or soak cycle, set the water level to maximum, turn rinse and spin off so only **wash** is selected, and press start. Once the tub is full and starts to turn, press pause. Button names and order differ by brand, so check the "wash only" or "fill" section of your manual.
+
+**Can I clean the tub with baking soda?**
+Baking soda is mildly alkaline, so it only takes the edge off smells; it is weak at loosening the mold film on the outside of the tub. Use oxygen bleach or an oxygen-based washer cleaner instead. You often see baking soda and vinegar used together, but they neutralize each other and leave almost no cleaning power.

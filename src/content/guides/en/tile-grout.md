@@ -1,7 +1,7 @@
 ---
 title: How to Clean Bathroom Tile Grout
 summary: Baking soda for soap scum, gel remover for black mold. And do not use acidic cleaners on grout often.
-description: Remove grime and black mold from bathroom floor and wall grout. Baking soda paste, gel mold remover, using a grout brush and why to avoid acids on grout.
+description: Remove grime, yellow stains and black mold from bathroom floor and wall grout. Baking soda paste, gel mold remover, using a grout brush and why to avoid acids on grout.
 space: bathroom
 target: surface
 difficulty: hard
@@ -33,7 +33,7 @@ tips:
 picks: [mold-remover]
 related: [silicone-mold, bathroom-mirror, toilet-stain]
 publishedAt: 2026-09-30
-updatedAt: 2026-12-15
+updatedAt: 2026-12-29
 ---
 
 ## Two kinds of grout grime
@@ -75,3 +75,6 @@ Yes. Mix oxygen bleach with warm water into a paste and spread it on the grout t
 
 **Can I use a steam cleaner?**
 It helps loosen soap scum. Steam alone will not remove mold stains inside the grout, though, and cracked or loose grout can be damaged further by the heat.
+
+**My grout has turned yellow.**
+Yellowing is usually layers of soap, body oil and mineral deposits. Spread baking soda paste, leave it for 30 minutes and scrub with a grout brush. Floor grout where water sits often has mineral scale mixed in, so if yellow remains, spray citric acid water and rinse within 5–10 minutes. Acids slowly wear grout away, so use them only occasionally and never on the same day as bleach. If the grout color itself has aged to yellow, cleaning will not bring it back; see the grout marker and regrouting options above.
