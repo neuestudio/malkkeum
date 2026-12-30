@@ -89,7 +89,7 @@ const midAd = d.steps.length >= 5 ? 3 : 0;
     </header>
 
     <figure class="g-hero">
-      <Media {...hero} sizes="100vw" alt={d.heroAlt ?? d.title} label={s.target[d.target]} tone={toneOf(d.space)} eager width={2000} height={1125} />
+      <Media {...hero} sizes="(min-width: 900px) 66vw, 100vw" alt={d.heroAlt ?? d.title} label={s.target[d.target]} tone={toneOf(d.space)} eager width={2000} height={1333} />
     </figure>
 
     <dl class="g-meta">
@@ -198,8 +198,16 @@ const midAd = d.steps.length >= 5 ? 3 : 0;
     max-width: 34em;
   }
   .g-hero {
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 3 / 2;
     overflow: hidden;
+    width: 100%;
+  }
+  /* 넓은 화면: 제목과 같은 오른쪽 열(2/3)에 맞춰 잘림 없이 */
+  @media (min-width: 900px) {
+    .g-hero {
+      width: calc((100% - 32px) * 2 / 3);
+      margin-left: auto;
+    }
   }
   .g-hero :global(.media) {
     width: 100%;

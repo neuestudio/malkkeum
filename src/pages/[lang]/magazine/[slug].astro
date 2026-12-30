@@ -63,7 +63,7 @@ const jsonLd = [
       <div class="a-by"><Byline lang={lang} published={d.publishedAt} updated={d.updatedAt} prefix={s.kind[d.kind]} /></div>
     </header>
     <figure class="a-hero">
-      <Media {...hero} sizes="100vw" alt={d.heroAlt ?? d.title} label={s.kind[d.kind]} tone="sage" eager width={2000} height={1333} />
+      <Media {...hero} sizes="(min-width: 1040px) 1000px, 100vw" alt={d.heroAlt ?? d.title} label={s.kind[d.kind]} tone="sage" eager width={2000} height={1333} />
     </figure>
     <div class="a-body">
       <div class="prose"><Content /></div>
@@ -110,9 +110,11 @@ const jsonLd = [
   }
   .a-hero {
     aspect-ratio: 3 / 2;
-    max-height: 78vh;
     overflow: hidden;
     width: 100%;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
   }
   .a-hero :global(.media) {
     width: 100%;
